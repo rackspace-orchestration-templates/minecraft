@@ -6,9 +6,4 @@ dependencies:
   - pip install hot
 test:
   override:
-  - |
-  if [[ ! -z ${OVERRIDE_OS_USERNAME} ]]; then OS_USERNAME=${OVERRIDE_OS_USERNAME}; fi ;\
-  if [[ ! -z ${OVERRIDE_OS_TENANT_ID} ]]; then OS_TENANT_ID=${OVERRIDE_OS_TENANT_ID}; fi ;\
-  if [[ ! -z ${OVERRIDE_OS_PASSWORD} ]]; then OS_PASSWORD=${OVERRIDE_OS_PASSWORD}; fi ;\
-  if [[ ! -z ${OVERRIDE_HEAT_URL} ]]; then HEAT_URL=${OVERRIDE_HEAT_URL}; fi ;\
-  hot test
+  - if [[ ! -z ${OVERRIDE_OS_USERNAME} ]]; then OS_USERNAME=${OVERRIDE_OS_USERNAME}; fi ; if [[ ! -z ${OVERRIDE_OS_TENANT_ID} ]]; then OS_TENANT_ID=${OVERRIDE_OS_TENANT_ID}; fi ; if [[ ! -z ${OVERRIDE_OS_PASSWORD} ]]; then OS_PASSWORD=${OVERRIDE_OS_PASSWORD}; fi ; if [[ ! -z ${OVERRIDE_HEAT_URL} ]]; then HEAT_URL=${OVERRIDE_HEAT_URL}; fi ; hot test

@@ -1,3 +1,4 @@
-hot
+TEST
 git+https://github.com/JasonBoyles/envshuffle
 git+https://github.com/JasonBoyles/bumper
+cold

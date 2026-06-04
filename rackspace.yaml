@@ -1,5 +1,5 @@
 schema-version: 1.0.0
-application-family: Miscellaneous
+application-fam: Miscellaneous
 application-name: Minecraft
 application-version: 1.8
 github-repository-name: minecraft
